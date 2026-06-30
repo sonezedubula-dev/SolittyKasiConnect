@@ -1,5 +1,5 @@
 # SolittyKasiConnect
-A customer-to-customer marketplace built with HTML, CSS, PHP and MySQL.
+A customer-to-customer marketplace platform for buying and selling goods built with HTML, CSS, PHP and MySQL.
 
 ## Features
 - User registration & login
